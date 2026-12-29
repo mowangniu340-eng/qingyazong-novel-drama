@@ -1,0 +1,33 @@
+{
+  "chapters": [
+    {
+      "actual_chars": 3375,
+      "chapter": 1,
+      "status": "已完成",
+      "target_chars": 3500,
+      "title": "债主封山",
+      "note": "v4读完没钱修什么仙前10章后重写，v1/v2/v3已备份"
+    },
+    {
+      "actual_chars": null,
+      "chapter": 2,
+      "status": "待写",
+      "target_chars": 3500,
+      "title": "第一位租客"
+    },
+    {
+      "actual_chars": null,
+      "chapter": 3,
+      "status": "待写",
+      "target_chars": 3500,
+      "title": "招租告示下山"
+    }
+  ],
+  "genre": "仙侠经营轻喜剧",
+  "next_step": "用户确认第一章v4后开写第二章",
+  "platform": "起点",
+  "status": "连载写作中",
+  "target_chapter_chars": 3500,
+  "title": "没钱修什么宗门？先收租",
+  "volume_1_chapters": 30
+}
