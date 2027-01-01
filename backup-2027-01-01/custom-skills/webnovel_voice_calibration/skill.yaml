@@ -1,0 +1,8 @@
+name: "webnovel_voice_calibration"
+title: "网文文风校准与正文生产"
+description: "Use when drafting or revising Chinese web novel prose, especially when a draft is rejected as AI味太重, when comparing external models such as Gemini for chapter generation, or when building character DNA, emotion beats, story-structure layers (故事结构), opening packages (开写包) and layered prompts and auditing generated chapters for numbers and continuity."
+category: "Writing"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

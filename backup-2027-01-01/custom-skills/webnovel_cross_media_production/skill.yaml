@@ -1,0 +1,8 @@
+name: "webnovel_cross_media_production"
+title: "网文IP跨媒介生产"
+description: "Use when adapting a Chinese web novel into an AI short drama (AI短剧), manga (漫本), character and scene assets, a management space, a创作工作台 (界面交互设计, 市场调研真实截图, 规格书, 页面UI高保真原型, referencing other platforms and open-source tools) or a deployed site, especially for batch image production, video generation failures, canon consistency across media and verifying the delivered result actually opens."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

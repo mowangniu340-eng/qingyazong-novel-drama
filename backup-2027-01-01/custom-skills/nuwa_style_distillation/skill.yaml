@@ -1,0 +1,5 @@
+name: "nuwa_style_distillation"
+title: "女娲式文风蒸馏"
+description: "Use when the user asks to install or apply Nuwa-style distillation to extract a web novel author's writing voice from real chapters, build a reusable style profile, and validate a rewrite against it."
+category: "Writing"
+include_in_prompt: true

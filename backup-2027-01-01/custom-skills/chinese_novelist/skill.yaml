@@ -1,0 +1,5 @@
+name: "chinese_novelist"
+title: "中文网文小说创作"
+description: "Use when the user wants to plan, write, continue, revise or validate a Chinese web novel for Fanqie, Qidian or a similar serialized platform, from idea and outline through chapter drafting and coherence checks."
+category: "Work and knowledge"
+include_in_prompt: true
